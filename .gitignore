@@ -1,0 +1,15 @@
+backend/.env
+venv/
+.venv/
+env/
+node_modules/
+dataset/
+data/
+*.h5
+*.pt
+*.pth
+*.pkl
+__pycache__/
+*.pyc
+build/
+dist/
